@@ -1,7 +1,7 @@
 url: https://pastaphony-api.vercel.app/api/notifications?action=health
 status: up
 code: 200
-responseTime: 303
-lastUpdated: 2026-12-02T18:04:56.505Z
+responseTime: 382
+lastUpdated: 2026-12-03T22:02:31.297Z
 startTime: 2026-07-24T01:07:11.293Z
 generator: Upptime <https://github.com/upptime/upptime>
