@@ -101,6 +101,9 @@ sites:
     url: https://pastaphonyhb.square.site
     method: HEAD
     slug: pastaphony-huntington-beach-storefront-coming-soon
+  - name: Pastaphony - San Clemente storefront
+    url: https://pastaphonysc.square.site
+    method: HEAD
   - name: OniGuru - Garden Grove storefront
     url: https://oniguru-gardengrove.square.site
     method: HEAD
