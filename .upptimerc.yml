@@ -65,6 +65,14 @@ sites:
   - name: Dreamers - www event bake
     url: https://www.dreamersmarkets.com/api/bake-health
     method: GET
+  # The vendor form's options (Dec 11 audit follow-up, Dec 14). The www page
+  # draws its dates and categories from this route, which asks the portal.
+  # 502/503 when the portal can't be reached or the shared secret is wrong, so
+  # a down here means the form can't load its markets. HEAD: the handler sets
+  # the same status for HEAD and GET, and HEAD skips the 16 KB body.
+  - name: Dreamers - www vendor form options
+    url: https://www.dreamersmarkets.com/api/apply-options
+    method: HEAD
 
   # --- Grandpa Coffee Bar ---
   - name: Grandpa Coffee Bar - website
